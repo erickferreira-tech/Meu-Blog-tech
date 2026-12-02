@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Blog</title>
+   <style>
+      header {
+         background-color: #183C63;
+         color: #FFFF;
+         text-align: center;
+         max-width: 800px;
+         margin: 0 auto;
+         padding: 16px;
+         border: 5px solid #c40505;
+      }
+
+      main {
+         background-color: #FFFF;
+         color: #183C63;
+         max-width: 800px;
+         margin: 0 auto;
+         padding: 16px;
+      }
+
+      img {
+         width: 80px;
+         height: 80px;
+      }
+   </style>
+</head>
+
+<body>
+   <header>
+      <p>Meu Blog Tech</p>
+      <p>vou compartilhar conhecimentos sobre tecnologia e programaçao</p>
+   </header>
+
+   <main>
+      <article>
+         <img src="imagem-blog.jpg"
+            alt="Ícone de livro aberto integrado a uma lâmpada e circuitos digitais em azul escuro e fundo branco, representando tecnologia e educação.">
+         <h2>Meu primeiro post</h2>
+         <p class="artigo-autor">Por:Erick Alves</p>
+         <p>Boas-Vidas ao meu Novo Blog! Aqui vou
+            compartilhar dicas de programaçao e curiosidades
+            da area de tecnologia.</p>
+         <button>❤️ <span>0</span></button>
+         <button>👍 <span>0</span></button>
+      </article>
+
+      <article>
+         <img src="imagem-blog.jpg"
+            alt="Ícone de livro aberto integrado a uma lâmpada e circuitos digitais em azul escuro e fundo branco, representando tecnologia e educação.">
+         <h2>Meu segundo post</h2>
+         <p class="artigo-autor">Por:Erick Alves</p>
+         <p>Boas-Vidas ao meu Novo Blog! Aqui vou
+            compartilhar dicas de programaçao e curiosidades
+            da area de tecnologia.</p>
+         <button>❤️ <span>0</span></button>
+         <button>👍 <span>0</span></button>
+      </article>
+   </main>
+
+   <script>
+      const botoes = document.querySelectorAll("button");
+
+      botoes.forEach(function (botao) {
+         let curtiu = false;
+         botao.addEventListener("click", botaoclicado);
+         function botaoclicado() {
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu === false) {
+               texto.textContent++;
+               curtiu = true;
+            } else {
+               texto.textContent--;
+               curtiu = false;
+            }
+         }
+      });
+   </script>
+</body>
+
+</html>
